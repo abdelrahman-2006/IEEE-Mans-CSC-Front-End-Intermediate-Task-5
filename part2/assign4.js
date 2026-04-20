@@ -1,0 +1,1 @@
+let elzero = document.getElementsByTagName('div')[0].lastChild.data;
